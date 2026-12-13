@@ -11,7 +11,7 @@
 
 [![Awesome](https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github)](https://github.com/ishandutta2007/Awesome-Awesome-Awesome)
 [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/jc4xtF58Ve)
-[![GitHub Stars](https://img.shields.io/github/stars/ishandutta2007/Awesome-Remote-IDE-Spark-Connectivity?style=flat-square&logo=github)](https://github.com/ishandutta2007/Awesome-Remote-IDE-Spark-Connectivity/stargazers)
+[![GitHub_Stars](https://img.shields.io/github/stars/ishandutta2007/Awesome-Remote-IDE-Spark-Connectivity?style=flat-square&logo=github)](https://github.com/ishandutta2007/Awesome-Remote-IDE-Spark-Connectivity/stargazers)
 [![GitHub Forks](https://img.shields.io/github/forks/ishandutta2007/Awesome-Remote-IDE-Spark-Connectivity?style=flat-square&logo=github)](https://github.com/ishandutta2007/Awesome-Remote-IDE-Spark-Connectivity/network/members)
 [![License](https://img.shields.io/github/license/ishandutta2007/Awesome-Remote-IDE-Spark-Connectivity?style=flat-square)](LICENSE)
 [![Contributions Welcome](https://img.shields.io/badge/Contributions-Welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
@@ -68,7 +68,7 @@ The **Cloud Development Environment (CDE) & Remote IDE market** is estimated at 
 
 ## Open-Source GitHub Projects 💻
 
-| Project | Stars | Description | License |
+| Project | GitHub_Stars | Description | License |
 |---------|-------|-------------|---------|
 | **[microsoft/vscode](https://github.com/microsoft/vscode)** | [![Stars](https://img.shields.io/github/stars/microsoft/vscode?style=social)](https://github.com/microsoft/vscode/stargazers) 195,540 | The foundational VS Code editor; runs locally or via code-server/web; powers Codespaces, Gitpod, Coder, and most cloud IDEs | MIT |
 | **[coder/code-server](https://github.com/coder/code-server)** | [![Stars](https://img.shields.io/github/stars/coder/code-server?style=social)](https://github.com/coder/code-server/stargazers) 80,079 | VS Code running on a remote server, accessible through the browser; the building block for many self-hosted IDE solutions | MIT |
@@ -84,7 +84,7 @@ The **Cloud Development Environment (CDE) & Remote IDE market** is estimated at 
 | **[footprintai/containarium](https://github.com/footprintai/containarium)** | [![Stars](https://img.shields.io/github/stars/footprintai/containarium?style=social)](https://github.com/footprintai/containarium/stargazers) 325 | Self-hosted LXC/K8s sandbox platform for AI agents & shared dev envs; full Linux OS with systemd, SSH, Docker-in-LXC | Apache-2.0 |
 | **[apache/livy](https://github.com/apache/livy)** | [![Stars](https://img.shields.io/github/stars/apache/livy?style=social)](https://github.com/apache/livy/stargazers) 963 | REST interface for Apache Spark; enables remote job submission & management; alternative to Spark Connect for some use cases | Apache-2.0 |
 
-> **Sorted by GitHub Stars — Descending** ⭐
+> **Sorted by GitHub_Stars — Descending** ⭐
 
 ### Additional Strong Open-Source Options
 
